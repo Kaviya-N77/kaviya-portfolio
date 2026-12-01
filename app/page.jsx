@@ -35,11 +35,11 @@ export default function Home() {
 
             <h1>
               Kaviya
-              <span>Aspiring Software Developer</span>
+              <span>Aspiring Software Engineer</span>
             </h1>
 
             <p className="hero-description">
-              Passionate about software development, web technologies,
+              Passionate about web technologies,
               cloud computing and cybersecurity. I enjoy learning new
               technologies and building innovative projects.
             </p>
